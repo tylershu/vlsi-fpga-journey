@@ -6,9 +6,9 @@
 
 ## Status Dashboard
 
-* **Current Session:** `1` / `500`
+* **Current Session:** `2` / `500`
 * **Current Phase:** `Phase 1: RTL, Verilog-2001, SystemVerilog & Dev Workflow`
-* **Last Completed Date:** `____-__-__`
+* **Last Completed Date:** `2026-12-24`
 * **Target Job-Ready Gate 1 (Defense FPGA / DSP-on-FPGA / Junior DV):** Session `250`
 * **Target Job-Ready Gate 2 (ASIC RTL / Full UVM / Senior Pivot):** Session `500`
 * **Selected Year 2 Capstone Track:** `[ ] FPGA/DSP DDC` | `[ ] ASIC RTL RV32I SoC` | `[ ] Full UVM Verification`
@@ -17,7 +17,7 @@
 
 ## Windows & Open-Source Toolchain Setup Checklist
 
-- [ ] Install WSL2 + Ubuntu (22.04 or 24.04) on Windows
+- [x] Install WSL2 + Ubuntu (22.04 or 24.04) on Windows
 - [ ] Install Git, Python 3, `pip`, and `make` inside WSL2
 - [ ] Install `verilator`, `iverilog` (Icarus Verilog), `yosys`, and `gtkwave` (or Surfer) inside WSL2
 - [ ] Install `cocotb`, `pytest`, `numpy`, and `scipy` in Python virtual environment
@@ -36,7 +36,7 @@ Mark `[x]` as you finish each session and jot the date + short takeaway or Git c
 
 | Session | Done | Task / Topic | Date | Notes / Commit |
 | :--- | :---: | :--- | :--- | :--- |
-| 1 | [ ] | Create GitHub repo `vlsi-fpga-journey/`, add this tracker, install WSL2 + Ubuntu | 2026-12-23 | Repo created & pushed (`7a59d9b`); pending WSL2 + Ubuntu install on Windows |
+| 1 | [x] | Create GitHub repo `vlsi-fpga-journey/`, add this tracker, install WSL2 + Ubuntu | 2026-12-24 | Repo created & pushed (`7a59d9b`, consolidated `26f2574`); WSL2 + Ubuntu installed on Windows |
 | 2 | [ ] | Install `verilator`, `iverilog`, `yosys`, `gtkwave`, Python, `cocotb`; run smoke test |  |  |
 | 3 | [ ] | NotebookLM Phase 1 setup: SV `logic` vs `wire`/`reg`, `always_ff`/`always_comb` |  |  |
 | 4 | [ ] | Logicode P-01: Edge Detector in SystemVerilog; inspect waveform & netlist |  |  |
