@@ -1,0 +1,56 @@
+# Verilator & Icarus Verilog build artifacts
+obj_dir/
+*.vvp
+*.out
+simv*
+csrc/
+
+# Waveforms
+*.vcd
+*.fst
+*.ghw
+*.lxt
+*.lxt2
+*.vpd
+*.fsdb
+*.gtkw.bak
+
+# Yosys / SymbiYosys / Formal outputs
+*_bmc/
+*_prove/
+*_cover/
+*.il
+*.json.bak
+
+# AMD Vivado generated files
+.Xil/
+*.Xil/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.srcs/utils_1/
+vivado*.zip
+
+# Python & cocotb
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+sim_build/
+results.xml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
