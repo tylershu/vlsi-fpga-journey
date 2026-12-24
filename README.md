@@ -6,12 +6,11 @@ Self-paced 2-year roadmap and 500-session engineering log transitioning from DSP
 
 | File | Purpose |
 | :--- | :--- |
-| [`vlsi-fpga-500-session-tracker.md`](./vlsi-fpga-500-session-tracker.md) | Master 2-year roadmap & 500-session checklist |
-| [`progress.md`](./progress.md) | Active status dashboard, phase summary, setup checklist & session journal |
-| [`PROMPTS.md`](./PROMPTS.md) | Copy-paste mentor prompts (NotebookLM & Google Antigravity) and resource packs |
+| [`progress.md`](./progress.md) | Single source of truth: status dashboard, setup checklist, full 500-session tracker & session log |
+| [`PROMPTS.md`](./PROMPTS.md) | Copy-paste mentor prompts (NotebookLM & Google Antigravity), resource packs & daily session split |
 | [`.gitignore`](./.gitignore) | Ignores Verilator, Icarus, Yosys, Vivado, waveform, and Python build artifacts |
 
-Planned layout as labs grow (see Session 58): `rtl/`, `tb/`, `scripts/`, `docs/`, `capstone/`.
+Planned layout as labs grow (see Session 58 in [`progress.md`](./progress.md)): `rtl/`, `tb/`, `scripts/`, `docs/`, `capstone/`.
 
 ## Quick Start — Install WSL2 + Ubuntu on Windows
 
@@ -39,8 +38,3 @@ sudo apt update && sudo apt upgrade -y
 git clone https://github.com/tylershu/vlsi-fpga-journey.git ~/vlsi-fpga-journey
 cd ~/vlsi-fpga-journey
 ```
-
-## Session Cadence
-
-- **30-minute session:** 10 min NotebookLM reading/quiz + 20 min one small RTL/testbench commit or Logicode problem.
-- **60-minute session:** 15 min NotebookLM theory/spec reading + 35 min Antigravity lab or simulation/waveform debug + 10 min updating [`progress.md`](./progress.md) / [`vlsi-fpga-500-session-tracker.md`](./vlsi-fpga-500-session-tracker.md) and pushing to Git.
